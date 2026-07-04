@@ -1,0 +1,260 @@
+New-Landing/ (Standalone Wedzat Landing Page)
+│
+├── 📄 Configuration Files
+│   ├── next.config.ts                 (Next.js configuration with production optimizations)
+│   ├── tailwind.config.ts             (Tailwind CSS utility configuration)
+│   ├── tsconfig.json                  (TypeScript strict mode configuration)
+│   ├── postcss.config.mjs             (PostCSS & Tailwind CSS pipeline)
+│   ├── eslint.config.mjs              (ESLint code quality rules)
+│   ├── package.json                   (Dependencies: React 19, Next.js 15.5, Tailwind 4)
+│   ├── package-lock.json              (Locked dependency versions)
+│   └── .gitignore                     (Git ignore patterns)
+│
+├── 📂 app/ (Next.js App Router)
+│   ├── layout.tsx                     (Root layout with metadata & SEO)
+│   ├── page.tsx                       (Home page - renders Landing component)
+│   ├── globals.css                    (Global styles, CSS variables, animations)
+│   │
+│   └── 📂 components/
+│       └── 📂 landing/
+│           ├── Landing.tsx            (2,358 lines - Main landing page component)
+│           │   ├── Header              (Sticky navigation with CTA buttons)
+│           │   ├── WeddingBanner       (Rotating carousel with 4 banner slides)
+│           │   ├── Hero                (Video + vendor cards section)
+│           │   ├── ThreeAudiences      (Path selection: Planning/Married/Vendor)
+│           │   ├── HowItWorks          (5-step process flow)
+│           │   ├── Milestone           (Referral rewards journey)
+│           │   ├── ExtractVendors      (Vendor extraction section)
+│           │   ├── BlogsSection        (6 blog posts grid)
+│           │   ├── RealStories         (Trending stories carousel)
+│           │   ├── MoreThanInspiration (6 feature cards)
+│           │   ├── Community           (Stats showcase)
+│           │   ├── CtaBanner           (Final CTA section)
+│           │   └── Footer              (Social links & navigation)
+│           │
+│           ├── RoleSelectionModal.tsx  (User journey selection dialog)
+│           │   └── 4 Role Selection Cards
+│           │       ├── Plan My Wedding
+│           │       ├── Married Couples
+│           │       ├── I'm a Vendor
+│           │       └── Role Switcher
+│           │
+│           └── landing.css             (Custom animations & carousel styles)
+│               ├── Banner carousel animations
+│               ├── Banner slide transitions
+│               ├── Confetti animations
+│               └── Vendor slider animations
+│
+├── 📂 data/ (Static Data)
+│   └── blogData.json                  (6 blog posts with metadata)
+│       ├── Destination Wedding Planning
+│       ├── Choose Wedding Vendors Online
+│       ├── Trending Wedding Décor Ideas
+│       ├── Bridal Beauty Planning
+│       ├── Real Weddings Real Stories
+│       └── Micro Luxury Weddings
+│
+├── 📂 public/ (Static Assets - Must be copied from original project)
+│   │
+│   ├── 📂 pics/ (Product Images - ~28 files)
+│   │   ├── Banner Images (4)
+│   │   │   ├── decorationbanner.jpeg
+│   │   │   ├── venuebanner.jpeg
+│   │   │   ├── photobanner.jpeg
+│   │   │   └── photobanner2.jpeg
+│   │   │
+│   │   ├── Couple Avatars (4)
+│   │   │   ├── copule1.png
+│   │   │   ├── couple2.png
+│   │   │   ├── couple3.jpeg
+│   │   │   └── couple4.jpg
+│   │   │
+│   │   ├── Vendor Images (4)
+│   │   │   ├── photographerimg.jpeg
+│   │   │   ├── makeupartistimg.jpg
+│   │   │   ├── decoratorimg.jpg
+│   │   │   └── venueimg.jpg
+│   │   │
+│   │   ├── Blog Post Covers (6)
+│   │   │   ├── blog-post-1-1.svg
+│   │   │   ├── blog-post-2-1.svg
+│   │   │   ├── blog-post-3-1.svg
+│   │   │   ├── blog-post-4-1.svg
+│   │   │   ├── blog-post-5-1.svg
+│   │   │   └── blog-post-6-1.svg
+│   │   │
+│   │   ├── Vendor Logos (3)
+│   │   │   ├── makeuplogo.jpeg
+│   │   │   ├── decorationlogo.jpeg
+│   │   │   └── photographerlogo.jpeg
+│   │   │
+│   │   ├── Three Audiences Images (3)
+│   │   │   ├── image1.png (Planning your dream wedding)
+│   │   │   ├── image2.png (Already married)
+│   │   │   └── image3.png (Grow your business)
+│   │   │
+│   │   ├── Role Selection Modal Images (4)
+│   │   │   ├── imagemarried.png
+│   │   │   ├── imageplanning.png
+│   │   │   ├── imagevendor.png
+│   │   │   └── explorer.png
+│   │   │
+│   │   ├── UI Assets (3)
+│   │   │   ├── likeicon.png
+│   │   │   ├── hearticon.png
+│   │   │   └── wedzat.png
+│   │   │
+│   │   └── Secondary Images
+│   │       └── secondimg.jpg
+│   │
+│   ├── 📂 icons/ (Icon Assets - 2 files)
+│   │   ├── WedzatLogoMain.png
+│   │   └── WedzatLogoMain.svg
+│   │
+│   └── 📂 videos/ (Video Assets - 2 files)
+│       ├── herovideo.mp4    (Hero section background video)
+│       └── v2.mp4           (Vendor extraction demo video)
+│
+├── 📂 Documentation (Setup & Deployment Guides)
+│   ├── README.md                      (Complete project documentation)
+│   │   ├── Quick Start
+│   │   ├── Project Structure
+│   │   ├── Features List
+│   │   ├── Technologies
+│   │   ├── Deployment Options
+│   │   └── Troubleshooting
+│   │
+│   ├── SETUP_SUMMARY.md               (Extraction summary & next steps)
+│   │   ├── What Was Extracted
+│   │   ├── Next Steps (5 steps)
+│   │   ├── Project Statistics
+│   │   ├── Key Features
+│   │   ├── Navigation Configuration
+│   │   ├── Pre-Launch Checklist
+│   │   └── Performance Expectations
+│   │
+│   ├── DEPLOYMENT.md                  (Multi-platform deployment guide)
+│   │   ├── Vercel Deployment (Recommended)
+│   │   ├── Netlify Deployment
+│   │   ├── AWS Amplify
+│   │   ├── Docker Containers
+│   │   ├── Heroku
+│   │   ├── Performance Optimization
+│   │   ├── Post-Deployment Checklist
+│   │   └── Troubleshooting
+│   │
+│   ├── ASSETS_REQUIRED.md             (Asset checklist & copying instructions)
+│   │   ├── Critical Assets List
+│   │   ├── Asset Categories (9 categories)
+│   │   ├── Copy Instructions
+│   │   ├── Verification Checklist
+│   │   ├── Asset Path Reference
+│   │   ├── Total Assets Summary
+│   │   └── CDN Alternative
+│   │
+│   ├── DIRECTORY_STRUCTURE.txt        (This file - project layout)
+│   │
+│   ├── .env.example                   (Environment variables template)
+│   │
+│   └── .gitignore                     (Git ignore patterns)
+│
+└── 📊 Dependencies Summary
+    ├── Runtime (5 packages)
+    │   ├── next@15.5.7
+    │   ├── react@19.0.0
+    │   ├── react-dom@19.0.0
+    │   ├── lucide-react@0.479.0
+    │   └── react-icons@5.5.0
+    │
+    └── Development (4 packages)
+        ├── typescript@5.9.2
+        ├── tailwindcss@4
+        ├── @tailwindcss/postcss@4
+        └── @types/node@20.19.9
+
+
+📋 TOTAL FILE COUNT
+═══════════════════════════════════════════════════════════════
+Configuration Files         : 7 files
+Source Code                 : 4 files (TypeScript + CSS)
+Data Files                  : 1 file (JSON)
+Documentation              : 5 files (Markdown)
+Git Files                  : 1 file (.gitignore)
+Public Assets              : ~30+ files (images, videos, icons)
+═══════════════════════════════════════════════════════════════
+TOTAL                      : ~45-50 files
+
+
+⚙️ CONFIGURATION DETAILS
+═══════════════════════════════════════════════════════════════
+TypeScript: Strict mode enabled
+Tailwind: Utility-first, JIT compiler
+Next.js: App Router, Standalone Output
+Security: Headers configured, CSP enabled
+Performance: Image optimization, CSS minification
+Quality: ESLint configured
+═══════════════════════════════════════════════════════════════
+
+
+🚀 BUILD OUTPUT STRUCTURE (.next/)
+═══════════════════════════════════════════════════════════════
+.next/
+├── app-build-manifest.json
+├── build-manifest.json
+├── preload-manifest.json
+├── routes-manifest.json
+├── server/
+│   ├── app/
+│   ├── lib/
+│   └── middleware
+├── static/
+│   ├── chunks/
+│   ├── css/
+│   └── media/
+└── standalone/
+    ├── node_modules/ (copied)
+    ├── public/ (copied)
+    └── .next/
+═══════════════════════════════════════════════════════════════
+
+
+📝 QUICK REFERENCE
+═══════════════════════════════════════════════════════════════
+Main Component File      : app/components/landing/Landing.tsx
+Main Stylesheet         : app/globals.css
+Configuration           : next.config.ts
+Blog Data              : data/blogData.json
+Blog Modal             : RoleSelectionModal.tsx
+Custom CSS             : landing.css
+Public Assets Folder   : public/ (must copy from original)
+═══════════════════════════════════════════════════════════════
+
+
+✅ FILE READINESS CHECKLIST
+═══════════════════════════════════════════════════════════════
+[✓] All configuration files present
+[✓] TypeScript components configured
+[✓] Tailwind CSS configured
+[✓] Global styles in place
+[✓] Blog data JSON ready
+[✓] Documentation complete
+[✓] .gitignore configured
+[⚠] Public assets - MUST COPY (see ASSETS_REQUIRED.md)
+═══════════════════════════════════════════════════════════════
+
+
+🔗 IMPORT PATHS (Path Aliases)
+═══════════════════════════════════════════════════════════════
+@/*              Maps to project root (e.g., @/data/blogData.json)
+                 Configured in tsconfig.json
+═══════════════════════════════════════════════════════════════
+
+
+📦 NEXT STEPS
+═══════════════════════════════════════════════════════════════
+1. Copy assets from original project (ASSETS_REQUIRED.md)
+2. npm install (Install dependencies)
+3. npm run dev (Test locally at http://localhost:3001)
+4. npm run build (Production build)
+5. Deploy to Vercel/Netlify/AWS (DEPLOYMENT.md)
+═══════════════════════════════════════════════════════════════

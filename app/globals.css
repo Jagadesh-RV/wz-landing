@@ -1,0 +1,90 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f3f0f0;
+  --foreground: #111111;
+  --font-geist-sans: Arial, Helvetica, sans-serif;
+  --font-geist-mono: "Courier New", Courier, monospace;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+* {
+  -ms-overflow-style: auto;
+  scrollbar-width: auto;
+}
+
+*::-webkit-scrollbar {
+  display: block;
+}
+
+html,
+body {
+  -webkit-overflow-scrolling: touch;
+}
+
+main::-webkit-scrollbar,
+main::-webkit-scrollbar-track,
+main::-webkit-scrollbar-thumb {
+  display: none;
+}
+
+.logo-frame {
+  transition: opacity 0.3s ease-in-out;
+  will-change: opacity;
+  backface-visibility: hidden;
+  -webkit-font-smoothing: antialiased;
+  transform: translateZ(0);
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.logo-frame img {
+  max-width: 100%;
+  height: auto;
+}
+
+main {
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+.overflow-x-auto {
+  -webkit-overflow-scrolling: touch;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.line-clamp-2 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  line-clamp: 2;
+}
+
+.line-clamp-3 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+}

@@ -1,0 +1,64 @@
+{
+  "blogs": [
+    {
+      "slug": "destination-wedding-planning-india",
+      "image": "/pics/blog-post-1-1.svg",
+      "category": "Destination Weddings",
+      "title": "Destination Wedding Planning in India: Venues, Budgets & Smart Vendor Tips",
+      "excerpt": "A destination wedding in India is more than a ceremony—it's an experience filled with emotion, beauty, and unforgettable moments. Couples today look for something more meaningful than a typical banquet hall celebration.",
+      "author": "Swetha",
+      "date": "Feb 2",
+      "readTime": "2 Min Read"
+    },
+    {
+      "slug": "choose-wedding-vendors-online",
+      "image": "/pics/blog-post-2-1.svg",
+      "category": "Wedding Planning",
+      "title": "How to Choose the Right Wedding Vendors Online: A Practical Guide for Couples",
+      "excerpt": "Choosing the right wedding vendors can make or break your entire celebration. Every moment—your décor, your photos, your bridal look, your food, your music, depends on professionals who truly understand your vision.",
+      "author": "Karthik",
+      "date": "March 10",
+      "readTime": "8 Min Read"
+    },
+    {
+      "slug": "trending-wedding-decor-ideas-india",
+      "image": "/pics/blog-post-3-1.svg",
+      "category": "Wedding Décor",
+      "title": "Trending Wedding Décor Ideas in India: Personalization, 3D Designs & Fresh Inspirations",
+      "excerpt": "Indian wedding décor has transformed in the last few years. Couples no longer want generic mandaps or repetitive setups. They want décor that reflects emotion, personality, culture, and creativity.",
+      "author": "Keerthi",
+      "date": "March 25",
+      "readTime": "7 Min Read"
+    },
+    {
+      "slug": "bridal-beauty-planning-made-easy",
+      "image": "/pics/blog-post-4-1.svg",
+      "category": "Bridal Makeup",
+      "title": "Bridal Beauty Planning Made Easy: Makeup Tips, Artist Selection & Trial Checklist",
+      "excerpt": "Every bride wants to look her absolute best on her wedding day, but bridal makeup involves more than choosing an artist. It requires planning, trials, skincare routines, and clear communication.",
+      "author": "Anika",
+      "date": "April 12",
+      "readTime": "6 Min Read"
+    },
+    {
+      "slug": "real-weddings-real-stories",
+      "image": "/pics/blog-post-5-1.svg",
+      "category": "Real Weddings",
+      "title": "Real Weddings, Real Stories: What Couples Wish They Knew Before Planning Their Big Day",
+      "excerpt": "Every couple who has planned a wedding has a story, mistakes, surprises, lessons, and magical moments. Real wedding insights are powerful because they come from experience rather than theory.",
+      "author": "Sridevi",
+      "date": "May 25",
+      "readTime": "5 Min Read"
+    },
+    {
+      "slug": "micro-luxury-weddings-india-2025-2026",
+      "image": "/pics/blog-post-6-1.svg",
+      "category": "Wedding Trends",
+      "title": "From Big Fat Shaadi to Micro Luxury: How Indian Weddings Are Shrinking Guest Lists but Growing Budgets in 2025 & 2026",
+      "excerpt": "Indian weddings in 2025 look nothing like the grand 500 to 1,000 guest celebrations India grew up with. A new wave of couples, Millennials and Gen Z are rewriting the rules. The hot trend? Micro luxury weddings: small, intimate celebrations with 50 to 100 guests, but with bigger budgets and richer experiences.",
+      "author": "Harini",
+      "date": "June 19",
+      "readTime": "8 Min Read"
+    }
+  ]
+}
